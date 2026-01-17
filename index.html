@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Healthcare Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🩺 Mini Healthcare Support</h1>
+  <p class="subtitle">Patient Assistance & Support Form</p>
+
+  <form id="supportForm" class="card">
+    <input type="text" id="name" placeholder="Patient Name" required>
+    <input type="number" id="age" placeholder="Age" required>
+
+    <input type="text" id="problem" placeholder="Enter Your Problem" required>
+
+    <input type="text" id="phone" placeholder="Contact Number" required>
+
+    <textarea id="problem" placeholder="Describe health issue"></textarea>
+
+    <button type="submit">Submit Request</button>
+  </form>
+
+  <div id="response" class="response"></div>
+
+  <a href="chatbot.html" class="link-btn">🤖 Open Healthcare Chatbot</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
